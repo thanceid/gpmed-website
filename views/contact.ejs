@@ -19,7 +19,7 @@
     <div class="contact-grid">
       <!-- Form -->
       <div class="contact-form">
-        <h3 style="margin-bottom: 24px;">Στείλτε μας μήνυμα</h3>
+        <h3 class="mb-24">Στείλτε μας μήνυμα</h3>
 
         <% if (messageSent) { %>
         <div class="success-msg">
@@ -55,7 +55,7 @@
             <label for="message">Μήνυμα</label>
             <textarea id="message" name="message" required placeholder="Γράψτε το μήνυμά σας εδώ..."></textarea>
           </div>
-          <button type="submit" class="btn btn-primary" style="width: 100%;">Αποστολή</button>
+          <button type="submit" class="btn btn-primary w-full">Αποστολή</button>
         </form>
       </div>
 
@@ -74,23 +74,23 @@
           <div>
             <h4>Τηλέφωνα</h4>
             <p>
-              <a href="tel:2105224105" style="color: var(--primary); font-weight: 600;">210 5224105</a><br>
-              <a href="tel:2105224106" style="color: var(--primary); font-weight: 600;">210 5224106</a><br>
+              <a href="tel:2105224105" class="text-link">210 5224105</a><br>
+              <a href="tel:2105224106" class="text-link">210 5224106</a><br>
               Fax: 210 5232946
             </p>
           </div>
         </div>
 
         <div class="contact-info-card">
-          <div class="icon-wrap" style="background: #e8a317;">&#128231;</div>
+          <div class="icon-wrap bg-warning">&#128231;</div>
           <div>
             <h4>Email</h4>
-            <p><a href="mailto:info@gazipappas.gr" style="color: var(--primary); font-weight: 600;">info@gazipappas.gr</a></p>
+            <p><a href="mailto:info@gazipappas.gr" class="text-link">info@gazipappas.gr</a></p>
           </div>
         </div>
 
         <div class="contact-info-card">
-          <div class="icon-wrap" style="background: #8b5cf6;">&#128338;</div>
+          <div class="icon-wrap bg-purple">&#128338;</div>
           <div>
             <h4>Ωράριο Λειτουργίας</h4>
             <p>

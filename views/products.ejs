@@ -83,13 +83,13 @@
       <div class="fade-in">
         <span class="section-label">Αναλώσιμα</span>
         <h2 class="section-title"><%= p.name %></h2>
-        <p style="color: var(--gray-600); line-height: 1.8; margin-bottom: 20px;"><%= p.description %></p>
+        <p class="text-body mb-20"><%= p.description %></p>
         <div class="product-features">
           <% if (p.features) { p.features.split('|').forEach(f => { %>
           <span class="tag"><%= f %></span>
           <% }) } %>
         </div>
-        <a href="/contact" class="btn btn-primary" style="margin-top: 24px;">Ρωτήστε μας</a>
+        <a href="/contact" class="btn btn-primary mt-24">Ρωτήστε μας</a>
       </div>
       <% }) %>
 
@@ -97,13 +97,13 @@
       <div class="fade-in">
         <span class="section-label">Περιφερειακά</span>
         <h2 class="section-title"><%= p.name %></h2>
-        <p style="color: var(--gray-600); line-height: 1.8; margin-bottom: 20px;"><%= p.description %></p>
+        <p class="text-body mb-20"><%= p.description %></p>
         <div class="product-features">
           <% if (p.features) { p.features.split('|').forEach(f => { %>
           <span class="tag"><%= f %></span>
           <% }) } %>
         </div>
-        <a href="/contact" class="btn btn-primary" style="margin-top: 24px;">Ρωτήστε μας</a>
+        <a href="/contact" class="btn btn-primary mt-24">Ρωτήστε μας</a>
       </div>
       <% }) %>
     </div>
